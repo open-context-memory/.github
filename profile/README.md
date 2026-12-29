@@ -1,6 +1,6 @@
 ![Open Context Memory — Self-hosted memory for AI agents](https://raw.githubusercontent.com/open-context-memory/.github/main/profile/header.png)
 
-[Website](https://open-context-memory.github.io/) · [Source code](https://github.com/open-context-memory/open-context-memory) · [Quickstart](https://open-context-memory.github.io/#start) · [Connection options](https://github.com/open-context-memory/open-context-memory#连接方式)
+[Website](https://open-context-memory.github.io/) · [Source code](https://github.com/open-context-memory/open-context-memory) · [Quickstart](https://open-context-memory.github.io/#start) · [Connection options](https://open-context-memory.github.io/guide.html#connect) · [Architecture](https://open-context-memory.github.io/architecture.html)
 
 ## Carry project decisions across tools
 
@@ -8,7 +8,7 @@ Use REST to save a note explaining why your team chose SQLite. A month later, as
 
 **Open Context Memory** runs on your own server. Start with SQLite and offline search, or connect Ollama for local fact extraction and embeddings. Choose which clients can read, write, or delete memories.
 
-Connect Codex with [browser OAuth](https://github.com/open-context-memory/open-context-memory#用浏览器授权) or a [device code](https://github.com/open-context-memory/open-context-memory#用设备码登录终端). Scripts and MCP clients can also use an [API key](https://github.com/open-context-memory/open-context-memory#连接方式).
+Connect Codex with [browser OAuth](https://open-context-memory.github.io/guide.html#oauth) or a [device code](https://open-context-memory.github.io/guide.html#device). Scripts and MCP clients can also use an [API key](https://open-context-memory.github.io/guide.html#connect).
 
 ## 换个 AI 助手，也能接着上次的讨论
 
@@ -16,6 +16,6 @@ Connect Codex with [browser OAuth](https://github.com/open-context-memory/open-c
 
 记忆保存在你自己的服务器上。用 SQLite 就能离线检索，也可以接入 Ollama，在本地提取事实、生成向量。你可以分别设置每个客户端的读取、写入和删除权限。
 
-Codex 可以用[浏览器 OAuth 授权](https://github.com/open-context-memory/open-context-memory#用浏览器授权)，也可以在 SSH 终端用[设备码登录](https://github.com/open-context-memory/open-context-memory#用设备码登录终端)。脚本和 MCP 客户端也支持 API Key。
+Codex 可以用[浏览器 OAuth 授权](https://open-context-memory.github.io/guide.html#oauth)，也可以在 SSH 终端用[设备码登录](https://open-context-memory.github.io/guide.html#device)。脚本和 MCP 客户端也支持 API Key。
 
-[快速部署](https://github.com/open-context-memory/open-context-memory#docker-quickstart) · [选择连接方式](https://github.com/open-context-memory/open-context-memory#连接方式) · [浏览和管理记忆](https://github.com/open-context-memory/open-context-memory#我的记忆)
+[快速部署](https://open-context-memory.github.io/guide.html#start) · [选择连接方式](https://open-context-memory.github.io/guide.html#connect) · [浏览和管理记忆](https://open-context-memory.github.io/guide.html#browser) · [系统架构](https://open-context-memory.github.io/architecture.html)
